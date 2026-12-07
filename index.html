@@ -10,7 +10,6 @@
 
 <header class="app-header">
   <h1>IT Asset Accountability Form Formatter</h1>
-  <p>Fill in the details, preview the form, then download the filled Word document (made from the official COSID template). Everything stays in your browser.</p>
 </header>
 
 <main class="app-main">
@@ -22,16 +21,15 @@
     <div class="field-row">
       <label class="field">
         <span class="label">Employee Name <b class="req">*</b></span>
-        <input id="empName" type="text" placeholder="e.g. Juan Dela Cruz" autocomplete="off">
+        <input id="empName" type="text" placeholder="e.g. Myoui Mina" autocomplete="off">
       </label>
       <label class="field">
         <span class="label">Position <b class="req">*</b></span>
-        <input id="empPosition" type="text" placeholder="e.g. Service Desk Analyst" autocomplete="off">
+        <input id="empPosition" type="text" placeholder="e.g. Sindikato" autocomplete="off">
       </label>
     </div>
 
     <h2 class="section-title">Assets</h2>
-    <p class="hint">Choose a Description first, then the Brand/Model. Keyboard, Mouse, Headset and Webcam are set to “N/A” automatically.</p>
 
     <!-- Same 3-column table and 7 rows as the Word template -->
     <div class="table-wrap">
@@ -58,7 +56,6 @@
         <button id="btnExport" class="btn primary" type="button">Download Word (.docx)</button>
       </div>
     </div>
-    <p class="hint">Quick check of the details. This preview is approximate (spacing and page breaks may differ); the downloaded Word file is the exact COSID template. Need a PDF? Open the .docx in Word and choose Save As → PDF.</p>
     <div id="previewScroller" class="preview-scroller">
       <div id="previewScaler">
         <div id="formRoot"><!-- rendered from the Word template by js/app.js --></div>
@@ -66,8 +63,6 @@
     </div>
   </section>
 </main>
-
-<footer class="app-footer">Runs entirely in your browser. No data is stored or sent anywhere.</footer>
 
 <script src="vendor/jszip.min.js"></script>
 <script src="vendor/docx-preview.min.js"></script>
