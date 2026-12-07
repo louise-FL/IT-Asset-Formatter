@@ -1,0 +1,63 @@
+/* App UI. The form itself comes from the Word template (rendered by docx-preview). */
+@font-face{font-family:'Poppins';font-weight:300;font-style:normal;src:url('../fonts/poppins-latin-300-normal.woff2') format('woff2')}
+@font-face{font-family:'Poppins';font-weight:400;font-style:normal;src:url('../fonts/poppins-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Poppins';font-weight:500;font-style:normal;src:url('../fonts/poppins-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Poppins';font-weight:600;font-style:normal;src:url('../fonts/poppins-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:'Poppins';font-weight:700;font-style:normal;src:url('../fonts/poppins-latin-700-normal.woff2') format('woff2')}
+
+:root{
+  --blue:#217FA2; --gold:#BD9C67; --ink:#424043; --bg:#F3F2EE; --line:#D8D8D8; --err:#B3261E;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5}
+.app-header{max-width:980px;margin:0 auto;padding:28px 16px 8px}
+.app-header h1{margin:0 0 4px;font-size:1.5rem;color:var(--blue);font-weight:600}
+.app-header p{margin:0;font-size:.9rem;opacity:.85}
+.app-main > *{min-width:0}
+.app-main{max-width:980px;margin:0 auto;padding:12px 16px 32px;display:grid;gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px}
+.section-title{font-size:1.05rem;margin:20px 0 4px;font-weight:600;color:var(--ink)}
+.hint{margin:0 0 12px;font-size:.82rem;opacity:.8}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{display:flex;flex-direction:column;gap:4px}
+.label{font-size:.85rem;font-weight:500}
+.req{color:var(--err)}
+input[type=text],select{
+  width:100%;padding:9px 10px;font:inherit;font-size:.9rem;color:var(--ink);background:#fff;
+  border:1px solid #BFBFBF;border-radius:6px;min-height:40px;
+}
+input:focus,select:focus{outline:2px solid var(--blue);outline-offset:1px;border-color:var(--blue)}
+input:disabled,select:disabled{background:#EFEFEF;color:#777;cursor:not-allowed}
+input.invalid{border-color:var(--err)}
+.error-box{background:#FDECEA;border:1px solid #F3B8B3;color:var(--err);padding:10px 14px;border-radius:6px;margin-bottom:14px;font-size:.88rem}
+.error-box ul{margin:4px 0 0 18px;padding:0}
+
+/* Asset entry table: same 3 columns / 7 rows as the template */
+.table-wrap{overflow-x:auto}
+.asset-table{width:100%;border-collapse:collapse;min-width:560px;table-layout:fixed}
+.asset-table th{background:var(--gold);color:var(--ink);font-weight:600;font-size:.85rem;padding:9px 8px;text-align:center}
+.asset-table td{border:1px solid var(--gold);padding:5px}
+.asset-table col.c1{width:25%}.asset-table col.c2{width:45%}.asset-table col.c3{width:30%}
+.asset-table input,.asset-table select{text-align:center;text-align-last:center;min-height:36px;padding:6px 8px;font-size:.85rem}
+
+.button-bar{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.btn{font:inherit;font-size:.9rem;font-weight:500;padding:10px 20px;border-radius:6px;border:1px solid var(--blue);cursor:pointer;min-height:42px}
+.btn.primary{background:var(--blue);color:#fff}
+.btn.primary:hover{background:#1b6a88}
+.btn.ghost{background:#fff;color:var(--blue)}
+.btn.ghost:hover{background:#EAF4F8}
+.btn:disabled{opacity:.6;cursor:wait}
+.preview-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.preview-head .button-bar{margin-top:0}
+.preview-scroller{background:#9AA3A8;padding:14px;border-radius:6px;overflow:hidden;margin-top:6px}
+#previewScaler{transform-origin:top left}
+#formRoot .docx-wrapper{background:transparent;padding:0;align-items:flex-start}
+#formRoot .docx-wrapper > section.docx{margin-bottom:10px;box-shadow:none}
+.app-footer{text-align:center;font-size:.78rem;opacity:.7;padding:0 16px 28px}
+
+@media (max-width:640px){
+  .field-row{grid-template-columns:1fr}
+  .card{padding:14px}
+  .btn{flex:1 1 auto}
+}
