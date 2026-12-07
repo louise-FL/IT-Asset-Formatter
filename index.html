@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IT Asset Accountability Form Formatter</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="app-header">
+  <h1>IT Asset Accountability Form Formatter</h1>
+  <p>Fill in the details, preview the form, then download it as a PDF. Everything stays in your browser.</p>
+</header>
+
+<main class="app-main">
+
+  <!-- ============ EDITOR ============ -->
+  <section id="editor" class="card" aria-label="Form editor">
+    <div id="errorBox" class="error-box" role="alert" hidden></div>
+
+    <div class="field-row">
+      <label class="field">
+        <span class="label">Employee Name <b class="req">*</b></span>
+        <input id="empName" type="text" placeholder="e.g. Juan Dela Cruz" autocomplete="off">
+      </label>
+      <label class="field">
+        <span class="label">Position <b class="req">*</b></span>
+        <input id="empPosition" type="text" placeholder="e.g. Service Desk Analyst" autocomplete="off">
+      </label>
+    </div>
+
+    <h2 class="section-title">Assets</h2>
+    <p class="hint">Choose a Description first, then the Brand/Model. Keyboard, Mouse, Headset and Webcam are set to “N/A” automatically.</p>
+
+    <!-- Same 3-column table and 7 rows as the Word template -->
+    <div class="table-wrap">
+      <table id="assetTable" class="asset-table">
+        <thead>
+          <tr><th>Asset Number</th><th>Model/Brand</th><th>Description</th></tr>
+        </thead>
+        <tbody id="assetBody"></tbody>
+      </table>
+    </div>
+
+    <div class="button-bar">
+      <button id="btnPreview" class="btn primary" type="button">Preview Form</button>
+      <button id="btnClear" class="btn ghost" type="button">Clear Form</button>
+    </div>
+  </section>
+
+  <!-- ============ PREVIEW ============ -->
+  <section id="previewSection" class="card" aria-label="Form preview" hidden>
+    <div class="preview-head">
+      <h2 class="section-title">Preview</h2>
+      <div class="button-bar">
+        <button id="btnBack" class="btn ghost" type="button">Back to Edit</button>
+        <button id="btnExport" class="btn primary" type="button">Export to PDF</button>
+      </div>
+    </div>
+    <p class="hint">Check the details below. Only complete asset rows appear on the form.</p>
+    <div id="previewScroller" class="preview-scroller">
+      <div id="previewScaler">
+        <div id="formRoot"><!-- rendered by js/app.js --></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="app-footer">Runs entirely in your browser. No data is stored or sent anywhere.</footer>
+
+<script src="vendor/pdf-lib.min.js"></script>
+<script src="vendor/fontkit.umd.min.js"></script>
+<script src="vendor/pdf.min.js"></script>
+<script src="js/asset-catalog.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
