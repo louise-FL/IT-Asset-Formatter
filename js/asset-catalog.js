@@ -37,10 +37,13 @@ const assetCatalog = {
   ],
   "Webcam": [
     "A4tech"
-  ]
+  ],
+   "Keyboard & Mouse": [
+   "Lenovo/A4tech"
+   ]
 };
 
-const autoNACategories = ["Keyboard", "Mouse", "Headset", "Webcam"];
+const autoNACategories = ["Keyboard", "Mouse", "Headset", "Webcam", "Keyboard & Mouse"];
 
 const TOTAL_ROWS = 7;
 
