@@ -11,10 +11,13 @@
 const assetCatalog = {
   "Laptop": [
     "Lenovo ThinkPad E14",
-    "Dell Latitude 3420"
+    "Dell Latitude 3420",
+     "Acer TravelMate",
+     "Macbook Pro
   ],
   "Monitor": [
-    "Lenovo ThinkVision E24"
+    "Lenovo ThinkVision E24",
+     "Samsung F24T350FHE"
   ],
   "CPU": [
     "Lenovo ThinkCentre M70q"
@@ -38,7 +41,7 @@ const assetCatalog = {
 
 const autoNACategories = ["Keyboard", "Mouse", "Headset", "Webcam"];
 
-const TOTAL_ROWS = 7;
+const TOTAL_ROWS = 9;
 
 /* If a category has exactly one Brand/Model, pick it automatically
    (still reset whenever the Description changes). Set to false to disable. */
