@@ -23,7 +23,8 @@ const assetCatalog = {
     "Lenovo ThinkCentre M70q"
   ],
   "UPS": [
-    "APC 1000VA"
+    "APC 1000VA",
+     "PROLINK RO851SFCU"
   ],
   "Keyboard": [
     "Lenovo/A4tech"
