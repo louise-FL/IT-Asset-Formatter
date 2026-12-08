@@ -13,7 +13,7 @@ const assetCatalog = {
     "Lenovo ThinkPad E14",
     "Dell Latitude 3420",
      "Acer TravelMate",
-     "Macbook Pro
+     "Macbook Pro"
   ],
   "Monitor": [
     "Lenovo ThinkVision E24",
