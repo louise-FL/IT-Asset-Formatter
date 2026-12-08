@@ -41,7 +41,7 @@ const assetCatalog = {
 
 const autoNACategories = ["Keyboard", "Mouse", "Headset", "Webcam"];
 
-const TOTAL_ROWS = 9;
+const TOTAL_ROWS = 7;
 
 /* If a category has exactly one Brand/Model, pick it automatically
    (still reset whenever the Description changes). Set to false to disable. */
